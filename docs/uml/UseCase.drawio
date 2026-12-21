@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Page-1" id="CyGb7VGyXbGGTbxXfJIa">
+    <mxGraphModel dx="740" dy="509" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UQhuYktYaWhHecCIh8Pu-4" edge="1" parent="1" source="UQhuYktYaWhHecCIh8Pu-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;libavoidRouting=1;libavoidEdgeSpacing=14;" target="UQhuYktYaWhHecCIh8Pu-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="240" />
+              <mxPoint x="260" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UQhuYktYaWhHecCIh8Pu-1" parent="1" style="shape=umlActor;html=1;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Student" vertex="1">
+          <mxGeometry height="60" width="30" x="160" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="UQhuYktYaWhHecCIh8Pu-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Register Course" vertex="1">
+          <mxGeometry height="80" width="120" x="330" y="190" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="oLnUbrxjhop3ScZhVS0Z" name="Page-2">
+    <mxGraphModel dx="740" dy="509" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
